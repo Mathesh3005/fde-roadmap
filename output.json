@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Divya",
+    "marks": 91,
+    "city": "Trichy"
+  },
+  {
+    "name": "Arun",
+    "marks": 85,
+    "city": "Madurai"
+  },
+  {
+    "name": "Kumar",
+    "marks": 72,
+    "city": "Madurai"
+  }
+]
